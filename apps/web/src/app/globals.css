@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ocean-50: #f0f7fb;
+  --color-ocean-100: #dcebf4;
+  --color-ocean-600: #0e6b99;
+  --color-ocean-700: #0b5a80;
+  --color-ocean-900: #0a2e45;
+  --color-teal-accent: #14b8a6;
+  --color-sand: #f5f7f9;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body { @apply bg-white text-ocean-900 antialiased; }
